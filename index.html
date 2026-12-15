@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>하루 한 단어 | 영어 단어장</title>
+<style>
+:root{--ink:#202b26;--muted:#79867e;--green:#33765a;--green-dark:#245c45;--soft:#eaf3eb;--line:#e7ece7;--paper:#fff;--bg:#f6f8f4}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:14px}button,input,textarea,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #b6d9be;outline-offset:2px}.topbar{height:72px;background:#fff;border-bottom:1px solid var(--line)}.top-inner{max-width:1240px;height:100%;margin:auto;padding:0 32px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;letter-spacing:-.05em}.brand-mark{width:33px;height:33px;border-radius:10px;background:var(--green);color:white;display:grid;place-items:center;font-family:Georgia,serif;font-size:21px;font-weight:700}.top-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.top-note{color:#96a29a;font-size:12px}.sync-badge{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:700;padding:5px 10px;border-radius:999px;background:#edf4ed;color:#3d6b4d}.sync-badge.cloud{background:#e2f1e7;color:#1e5d3b}.sync-badge.local{background:#f2f4f2;color:#6c7a71}.outline-btn,.icon-btn{border:1px solid #e0e8e1;background:white;color:#52665a;border-radius:9px;padding:9px 13px;font-weight:650}.outline-btn:hover,.icon-btn:hover{background:#f2f7f2}.layout{max-width:1240px;margin:0 auto;padding:42px 32px 65px;display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:28px;align-items:start}.main{min-width:0}.eyebrow{font-size:11px;letter-spacing:.15em;color:var(--green);font-weight:800}.intro{margin:7px 0 25px}.intro h1{font-size:30px;letter-spacing:-.06em;line-height:1.3;margin:0 0 9px}.intro p{color:#819087;margin:0;line-height:1.6}.search-box{background:white;border:1px solid #dce8de;box-shadow:0 7px 22px rgba(41,78,52,.05);border-radius:14px;display:flex;align-items:center;padding:5px 6px 5px 18px;gap:12px}.search-icon{color:var(--green);flex:none}.search-box input{border:0;outline:0!important;min-width:0;flex:1;font-size:15px;padding:14px 0;background:transparent;color:var(--ink)}.search-box input::placeholder{color:#aab5ad}.search-btn,.primary-btn{border:0;background:var(--green);color:white;border-radius:9px;padding:13px 21px;font-weight:700}.search-btn:hover,.primary-btn:hover{background:var(--green-dark)}.suggestions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:14px 0 29px;color:#9ba89f;font-size:12px}.chip{border:0;background:#edf2ed;color:#74867a;border-radius:20px;padding:6px 11px}.chip:hover{background:#dcebe0;color:var(--green-dark)}.section-heading{display:flex;justify-content:space-between;align-items:end;margin:0 0 13px}.section-heading h2{font-size:16px;letter-spacing:-.04em;margin:0}.section-heading span{font-size:12px;color:#a1aea4}.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:0 5px 18px rgba(45,73,51,.035)}.word-card{padding:27px 29px;min-height:245px}.word-top{display:flex;align-items:flex-start;justify-content:space-between;gap:15px}.word-label{color:var(--green);font-size:11px;letter-spacing:.1em;font-weight:800}.word-title{font-size:36px;letter-spacing:-.04em;margin:6px 0 5px;overflow-wrap:anywhere;font-family:Georgia,serif;font-weight:600}.pronunciation{color:#89978d;font-size:14px}.sound-btn{border:0;background:var(--soft);color:var(--green);padding:11px 14px;border-radius:10px;font-weight:700;white-space:nowrap}.sound-btn:hover{background:#d9ebdd}.sound-settings{display:flex;align-items:center;gap:8px;margin-top:18px;color:#8b998f;font-size:12px}.sound-settings select{max-width:230px;border:1px solid #e5ebe5;border-radius:7px;background:#fff;color:#63766a;padding:6px}.divider{height:1px;background:#eef1ee;margin:22px 0}.meaning-heading{font-size:12px;color:#9aa79d;font-weight:700;margin-bottom:13px}.meanings{margin:0;padding-left:22px;color:#48574d;line-height:1.7}.meanings li{padding-left:4px;margin:5px 0}.meanings li::marker{color:#8cae96;font-weight:700}.empty{padding:38px 0;text-align:center;color:#8e9d92;line-height:1.7}.hint{display:flex;gap:12px;align-items:flex-start;margin-top:18px;padding:17px 19px;background:#edf4ed;border-radius:12px;color:#708678;line-height:1.6;font-size:12px}.hint strong{display:block;color:#52745d;font-size:13px;margin-bottom:2px}.side{padding:23px}.side-title{display:flex;justify-content:space-between;gap:12px;align-items:start}.side-title h2{font-size:16px;letter-spacing:-.04em;margin:0 0 5px}.side-title p{margin:0;color:#9aa79c;font-size:12px}.calendar-nav{display:flex;align-items:center;justify-content:space-between;margin:25px 0 17px}.calendar-nav strong{font-size:14px}.icon-btn{padding:5px 10px;line-height:1.3}.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center}.weekday{color:#a0ada3;font-size:11px;padding:4px 0 7px}.day,.blank{aspect-ratio:1;display:grid;place-items:center}.day{position:relative;border:0;border-radius:10px;background:transparent;color:#5e6e63;font-size:12px}.day:hover{background:#f0f6f0}.day.today{color:var(--green);font-weight:800;box-shadow:inset 0 0 0 1px #a9ceb2}.day.selected{background:var(--green);color:white;box-shadow:none}.day.has-entry:after{content:'';position:absolute;bottom:4px;width:4px;height:4px;background:#92be9d;border-radius:50%}.day.selected:after{background:white}.side-divider{height:1px;background:#edf1ed;margin:23px 0}.schedule-header{display:flex;justify-content:space-between;align-items:center;gap:10px}.schedule-header h3{margin:0;font-size:14px}.date-tag{background:#f1f6f1;color:#76917d;border-radius:20px;font-size:11px;padding:5px 9px}.check-row{display:flex;gap:8px;align-items:center;margin:17px 0;color:#627369;font-size:13px}.check-row input{accent-color:var(--green);width:16px;height:16px}.schedule-list{list-style:none;margin:0 0 14px;padding:0}.schedule-item{display:flex;align-items:flex-start;gap:8px;padding:9px 0;border-bottom:1px solid #f1f3f1;color:#65766a;font-size:12px}.schedule-item time{color:var(--green);font-weight:750;white-space:nowrap}.schedule-item span{flex:1;overflow-wrap:anywhere}.delete-btn{border:0;background:none;color:#a4afa7;padding:0 2px;font-size:16px;line-height:1}.no-schedule{color:#a6b1a9;font-size:12px;padding:8px 0 14px}.schedule-form{display:grid;grid-template-columns:105px 1fr;gap:7px}.field{width:100%;border:1px solid #e3ebe4;border-radius:8px;padding:10px;color:var(--ink);background:#fff;min-width:0}.field::placeholder{color:#b1bbb3}.schedule-form button{grid-column:1/-1;border:1px solid #dce9de;background:#f4f8f4;color:var(--green);border-radius:8px;padding:10px;font-weight:700}.small-note{font-size:11px;color:#a6b1a9;line-height:1.6;margin:14px 0 0}.admin-card{padding:25px}.admin-card h2{margin:0 0 7px;font-size:17px}.admin-card>p{color:#85948a;line-height:1.6;margin:0 0 20px;font-size:12px}.admin-form{display:grid;gap:14px}.admin-form label{display:grid;gap:7px;font-size:12px;font-weight:700;color:#64756a}.admin-form textarea{resize:vertical;min-height:100px;line-height:1.5}.admin-form .primary-btn{width:100%}.status{min-height:19px;color:var(--green);font-size:12px;line-height:1.5}.status.error{color:#ad5a52}.admin-head-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:7px}.admin-head-row h2{margin:0}.link-btn{border:0;background:none;color:#7a8980;font-size:12px;font-weight:650;padding:2px 4px}.link-btn:hover{color:var(--ink)}.cloud-box{margin-top:20px;padding-top:18px;border-top:1px solid #edf1ed;display:grid;gap:10px}.cloud-box h3{margin:0;font-size:13px;color:#3f5045}.cloud-actions{display:flex;gap:8px;flex-wrap:wrap}.footer{max-width:1240px;margin:0 auto;padding:0 32px 28px;color:#acb8ae;font-size:11px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.hidden{display:none!important}.modal-backdrop{position:fixed;inset:0;background:rgba(20,31,25,.42);display:grid;place-items:center;padding:20px;z-index:50}.modal-card{width:100%;max-width:360px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 16px 40px rgba(24,42,31,.16)}.modal-card h2{margin:0 0 6px;font-size:17px}.modal-card p{margin:0 0 16px;color:#7e8d83;font-size:12px;line-height:1.55}.modal-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:14px}@media(max-width:800px){.layout{grid-template-columns:1fr;gap:24px;padding-top:30px}.side{max-width:none}.calendar{gap:2px}.day,.blank{aspect-ratio:auto;height:39px}.top-note{display:none}}@media(max-width:480px){.top-inner{padding:0 18px}.topbar{height:64px}.layout{padding:28px 18px 45px}.intro h1{font-size:25px}.search-btn{padding:12px 15px}.word-card{padding:23px 20px}.word-title{font-size:30px}.sound-btn{font-size:12px;padding:10px}.footer{padding:0 18px 24px}.sound-settings{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="top-inner">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">a</span>하루 한 단어</div>
+    <div class="top-actions">
+      <span class="top-note">매일 조금씩, 영어와 가까워지는 시간</span>
+      <span id="syncBadge" class="sync-badge local" title="저장 상태">● 브라우저 저장</span>
+      <button id="adminToggle" class="outline-btn" type="button" aria-pressed="false">⚙ 관리자 모드</button>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <main class="main">
+    <div class="intro">
+      <div class="eyebrow">YOUR DAILY ENGLISH</div>
+      <h1>오늘은 어떤 단어를<br>알아볼까요?</h1>
+      <p>궁금한 영어 단어를 검색하고, 뜻과 발음을 함께 익혀보세요.</p>
+    </div>
+
+    <form id="searchForm" class="search-box" role="search">
+      <svg class="search-icon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.8" cy="10.8" r="7.1"/><path d="m16 16 4.5 4.5" stroke-linecap="round"/></svg>
+      <input id="searchInput" type="search" autocomplete="off" placeholder="영어 단어를 입력해 보세요" aria-label="영어 단어 검색">
+      <button class="search-btn" type="submit">검색</button>
+    </form>
+
+    <div class="suggestions">
+      <span>추천 단어</span>
+      <button class="chip" type="button" data-word="wonder">wonder</button>
+      <button class="chip" type="button" data-word="light">light</button>
+      <button class="chip" type="button" data-word="bright">bright</button>
+      <button class="chip" type="button" data-word="spring">spring</button>
+    </div>
+
+    <div class="section-heading"><h2>단어 살펴보기</h2><span>WORD &amp; MEANING</span></div>
+    <section class="card word-card" aria-live="polite"><div id="wordContent"></div></section>
+
+    <div class="hint">
+      <span aria-hidden="true">✦</span>
+      <div><strong>작은 습관이 큰 변화를 만들어요</strong>발음을 따라 읽고, 오늘 배운 단어를 한 번 더 떠올려 보세요.</div>
+    </div>
+  </main>
+
+  <aside id="calendarPanel" class="card side" aria-label="영어 공부 달력">
+    <div class="side-title"><div><h2>나의 공부 달력</h2><p>하루하루 채워가는 영어 습관</p></div><span aria-hidden="true">🌿</span></div>
+    <div class="calendar-nav">
+      <button id="prevMonth" class="icon-btn" type="button" aria-label="이전 달">‹</button>
+      <strong id="monthLabel"></strong>
+      <button id="nextMonth" class="icon-btn" type="button" aria-label="다음 달">›</button>
+    </div>
+    <div class="calendar" id="calendar"></div>
+    <div class="side-divider"></div>
+    <div class="schedule-header"><h3>공부 시간표</h3><span class="date-tag" id="selectedDate"></span></div>
+    <label class="check-row"><input type="checkbox" id="studied"> 이날 영어 공부를 했어요</label>
+    <ul id="scheduleList" class="schedule-list"></ul>
+    <form id="scheduleForm" class="schedule-form">
+      <input id="scheduleTime" class="field" type="time" aria-label="공부 시간" required>
+      <input id="scheduleText" class="field" maxlength="100" placeholder="공부할 내용" aria-label="공부할 내용" required>
+      <button type="submit">＋ 시간표 추가하기</button>
+    </form>
+    <p class="small-note">브라우저에 자동 저장되며, 클라우드(Firebase) 연결 시 여러 기기와 동기화됩니다.</p>
+  </aside>
+
+  <aside id="adminPanel" class="card admin-card hidden" aria-label="관리자 모드">
+    <div class="admin-head-row">
+      <h2>단어 추가하기</h2>
+      <button id="lockAdminBtn" class="link-btn" type="button">비밀번호 잠금</button>
+    </div>
+    <p>관리자 인증이 완료되었습니다. 추가한 단어와 일정은 브라우저와 클라우드 저장소에 반영됩니다.</p>
+    <form id="adminForm" class="admin-form">
+      <label>영어 단어<input id="newWord" class="field" type="text" maxlength="80" placeholder="예: lovely" required></label>
+      <label>발음 표기<input id="newPron" class="field" type="text" maxlength="100" placeholder="예: /ˈlʌvli/" required></label>
+      <label>뜻 <span style="font-weight:400;color:#98a69c">한 줄에 하나씩 입력해 주세요</span><textarea id="newMeanings" class="field" maxlength="1000" placeholder="사랑스러운&#10;아름다운" required></textarea></label>
+      <button class="primary-btn" type="submit">단어 추가하기</button>
+      <div id="adminStatus" class="status" role="status"></div>
+    </form>
+
+    <div class="cloud-box">
+      <h3>클라우드 동기화 (GitHub Pages + Firebase)</h3>
+      <p style="margin:0;color:#85948a;font-size:11px;line-height:1.55">Firebase Realtime Database 설정(JSON)을 넣으면 클라우드 서버에 단어가 저장됩니다. 미설정 시 브라우저 저장소만 사용합니다.</p>
+      <textarea id="firebaseConfigInput" class="field" style="min-height:76px;font-size:11px;font-family:monospace" placeholder='{"apiKey":"...","databaseURL":"https://...firebaseio.com","projectId":"..."}'></textarea>
+      <div class="cloud-actions">
+        <button id="saveCloudBtn" class="outline-btn" type="button">클라우드 연결 및 동기화</button>
+        <button id="clearLocalBtn" class="link-btn" type="button">브라우저 데이터 초기화</button>
+      </div>
+      <div id="cloudStatus" class="status" role="status"></div>
+    </div>
+  </aside>
+</div>
+
+<div id="pwModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="pwTitle">
+  <div class="modal-card">
+    <h2 id="pwTitle">관리자 비밀번호 입력</h2>
+    <p>관리자 모드에 들어가려면 비밀번호를 입력하세요.</p>
+    <form id="pwForm">
+      <input id="pwInput" class="field" type="password" inputmode="numeric" autocomplete="current-password" placeholder="비밀번호 8자리" required>
+      <div id="pwError" class="status error" style="margin-top:8px"></div>
+      <div class="modal-actions">
+        <button id="pwCancel" class="outline-btn" type="button">취소</button>
+        <button class="primary-btn" type="submit">확인</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<footer class="footer">
+  <span>하루 한 단어 · 매일의 배움이 쌓이는 공간</span>
+  <span id="storageInfo">저장 모드: LocalStorage</span>
+</footer>
+
+<script>
+(function(){
+'use strict';
+
+const ADMIN_PASSCODE = '20140710';
+const STORAGE_KEYS = {
+  words: 'daily_one_word_words_v1',
+  entries: 'daily_one_word_entries_v1',
+  firebaseConfig: 'daily_one_word_firebase_config_v1',
+  adminUnlocked: 'daily_one_word_admin_unlocked_v1'
+};
+
+const DEFAULT_WORDS = [
+  {word:'wonder',pron:'/ˈwʌndər/',meanings:['궁금해하다, 알고 싶어 하다','놀라움, 경이','놀라운 것, 경이로운 일']},
+  {word:'light',pron:'/laɪt/',meanings:['빛, 광선','가벼운, 무게가 적은','불을 켜다, 밝히다']},
+  {word:'bright',pron:'/braɪt/',meanings:['밝은, 빛나는','똑똑한, 영리한','희망찬, 유망한']},
+  {word:'spring',pron:'/sprɪŋ/',meanings:['봄','샘, 용수철','뛰어오르다, 솟아나다']},
+  {word:'book',pron:'/bʊk/',meanings:['책, 서적','예약하다']},
+  {word:'study',pron:'/ˈstʌdi/',meanings:['공부하다, 연구하다','공부, 학문','연구, 조사']},
+  {word:'love',pron:'/lʌv/',meanings:['사랑, 애정','사랑하다, 아주 좋아하다']},
+  {word:'good',pron:'/ɡʊd/',meanings:['좋은, 훌륭한','착한, 친절한','유익한 것']}
+];
+
+const $ = id => document.getElementById(id);
+const words = new Map();
+const entries = new Map();
+let currentWord = 'wonder';
+let adminUnlocked = sessionStorage.getItem(STORAGE_KEYS.adminUnlocked) === 'true';
+let cloudDbUrl = '';
+
+function el(tag, cls, text){
+  const n = document.createElement(tag);
+  if(cls) n.className = cls;
+  if(text !== undefined) n.textContent = text;
+  return n;
+}
+
+function loadInitialWords(){
+  words.clear();
+  DEFAULT_WORDS.forEach(item => words.set(item.word.toLowerCase(), {
+    word: item.word,
+    pron: item.pron,
+    meanings: [...item.meanings]
+  }));
+  try{
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEYS.words) || 'null');
+    if(Array.isArray(saved)){
+      saved.forEach(item => {
+        if(item && typeof item.word === 'string' && item.pron && Array.isArray(item.meanings) && item.meanings.length){
+          words.set(item.word.toLowerCase(), {
+            word: item.word,
+            pron: item.pron,
+            meanings: item.meanings
+          });
+        }
+      });
+    }
+  }catch(_){}
+}
+
+function saveWordsLocal(){
+  const arr = Array.from(words.values());
+  localStorage.setItem(STORAGE_KEYS.words, JSON.stringify(arr));
+}
+
+function loadInitialEntries(){
+  entries.clear();
+  try{
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEYS.entries) || '{}');
+    if(saved && typeof saved === 'object'){
+      Object.entries(saved).forEach(([k, v]) => {
+        if(v && typeof v === 'object'){
+          entries.set(k, {
+            studied: Boolean(v.studied),
+            items: Array.isArray(v.items) ? v.items.filter(x => x && x.time && x.text) : []
+          });
+        }
+      });
+    }
+  }catch(_){}
+}
+
+function saveEntriesLocal(){
+  const obj = {};
+  entries.forEach((v, k) => { obj[k] = v; });
+  localStorage.setItem(STORAGE_KEYS.entries, JSON.stringify(obj));
+}
+
+function updateSyncBadge(modeText, isCloud){
+  const badge = $('syncBadge');
+  const info = $('storageInfo');
+  badge.textContent = modeText;
+  badge.classList.toggle('cloud', Boolean(isCloud));
+  badge.classList.toggle('local', !isCloud);
+  if(info){
+    info.textContent = isCloud ? '저장 모드: LocalStorage + Cloud(Firebase)' : '저장 모드: LocalStorage (브라우저 저장)';
+  }
+}
+
+function getNormalizedDbUrl(cfg){
+  if(!cfg || typeof cfg !== 'object') return '';
+  const raw = (cfg.databaseURL || '').trim().replace(/\/+$/, '');
+  if(!raw) return '';
+  return raw;
+}
+
+async function syncWithCloud(pushLocal = false){
+  if(!cloudDbUrl) return;
+  try{
+    if(pushLocal){
+      const payload = {
+        words: Array.from(words.values()),
+        entries: Object.fromEntries(entries),
+        updatedAt: Date.now()
+      };
+      await fetch(cloudDbUrl + '/daily_one_word.json', {
+        method: 'PUT',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify(payload)
+      });
+    }
+    const res = await fetch(cloudDbUrl + '/daily_one_word.json');
+    if(!res.ok) throw new Error('HTTP ' + res.status);
+    const data = await res.json();
+    if(data && typeof data === 'object'){
+      if(Array.isArray(data.words)){
+        data.words.forEach(item => {
+          if(item && item.word && item.pron && Array.isArray(item.meanings) && item.meanings.length){
+            words.set(item.word.toLowerCase(), item);
+          }
+        });
+        saveWordsLocal();
+      }
+      if(data.entries && typeof data.entries === 'object'){
+        Object.entries(data.entries).forEach(([k, v]) => {
+          if(v && typeof v === 'object'){
+            entries.set(k, {
+              studied: Boolean(v.studied),
+              items: Array.isArray(v.items) ? v.items : []
+            });
+          }
+        });
+        saveEntriesLocal();
+      }
+      renderWord(currentWord);
+      renderCalendar();
+      renderSchedule();
+      updateSyncBadge('● 클라우드 동기화됨', true);
+    }
+  }catch(_){
+    updateSyncBadge('● 브라우저 저장(오프라인)', false);
+  }
+}
+
+function persistAll(pushCloud = true){
+  saveWordsLocal();
+  saveEntriesLocal();
+  if(pushCloud && cloudDbUrl){
+    syncWithCloud(true);
+  }
+}
+
+const wordContent = $('wordContent');
+function renderWord(query){
+  const key = (query || '').trim().toLowerCase();
+  const data = words.get(key);
+  wordContent.replaceChildren();
+  if(!data){
+    const box = el('div', 'empty', key ? '“' + query.trim() + '”에 대한 단어가 없어요.' : '검색할 영어 단어를 입력해 주세요.');
+    if(key){
+      box.appendChild(document.createElement('br'));
+      box.appendChild(document.createTextNode('관리자 모드에서 단어를 추가할 수 있어요.'));
+    }
+    wordContent.appendChild(box);
+    return;
+  }
+  currentWord = key;
+  const top = el('div', 'word-top');
+  const left = el('div');
+  left.append(el('div', 'word-label', 'TODAY’S WORD'), el('h3', 'word-title', data.word), el('div', 'pronunciation', data.pron));
+  const sound = el('button', 'sound-btn', '🔊 발음 듣기');
+  sound.type = 'button';
+  sound.setAttribute('aria-label', data.word + ' 영어 발음 듣기');
+  sound.addEventListener('click', speak);
+  top.append(left, sound);
+  wordContent.appendChild(top);
+
+  const settings = el('div', 'sound-settings');
+  const label = el('label', '', '영어 음성 선택');
+  label.htmlFor = 'voiceSelect';
+  const select = el('select');
+  select.id = 'voiceSelect';
+  settings.append(label, select);
+  wordContent.appendChild(settings);
+  fillVoices();
+
+  wordContent.appendChild(el('div', 'divider'));
+  wordContent.appendChild(el('div', 'meaning-heading', '단어의 뜻'));
+  const list = el('ol', 'meanings');
+  data.meanings.forEach(m => list.appendChild(el('li', '', m)));
+  wordContent.appendChild(list);
+}
+
+let chosenVoice = '';
+function fillVoices(){
+  const select = $('voiceSelect');
+  if(!select) return;
+  select.replaceChildren();
+  const base = el('option', '', '기본 영어 음성');
+  base.value = '';
+  select.appendChild(base);
+  if('speechSynthesis' in window){
+    speechSynthesis.getVoices().filter(v => /^en([-_]|$)/i.test(v.lang)).forEach(v => {
+      const option = el('option', '', v.name + ' (' + v.lang + ')');
+      option.value = v.voiceURI;
+      select.appendChild(option);
+    });
+  }
+  select.value = chosenVoice;
+  select.addEventListener('change', () => { chosenVoice = select.value; });
+}
+
+function speak(){
+  if(!('speechSynthesis' in window) || !('SpeechSynthesisUtterance' in window)){
+    alert('이 브라우저에서는 음성 재생을 지원하지 않습니다.');
+    return;
+  }
+  const data = words.get(currentWord);
+  if(!data) return;
+  const utterance = new SpeechSynthesisUtterance(data.word);
+  utterance.lang = 'en-US';
+  const voice = speechSynthesis.getVoices().find(v => v.voiceURI === chosenVoice);
+  if(voice){ utterance.voice = voice; utterance.lang = voice.lang; }
+  speechSynthesis.cancel();
+  speechSynthesis.speak(utterance);
+}
+
+if('speechSynthesis' in window) speechSynthesis.addEventListener('voiceschanged', fillVoices);
+
+$('searchForm').addEventListener('submit', e => {
+  e.preventDefault();
+  renderWord($('searchInput').value);
+});
+$('searchInput').addEventListener('input', e => {
+  const value = e.target.value.trim();
+  if(value) renderWord(value);
+  else renderWord('wonder');
+});
+document.querySelectorAll('[data-word]').forEach(button => {
+  button.addEventListener('click', () => {
+    $('searchInput').value = button.dataset.word;
+    renderWord(button.dataset.word);
+  });
+});
+
+function setAdminView(openAdmin){
+  $('adminToggle').setAttribute('aria-pressed', String(openAdmin));
+  $('adminToggle').textContent = openAdmin ? '← 달력으로 돌아가기' : '⚙ 관리자 모드';
+  $('calendarPanel').classList.toggle('hidden', openAdmin);
+  $('adminPanel').classList.toggle('hidden', !openAdmin);
+}
+
+function openPasswordModal(){
+  $('pwError').textContent = '';
+  $('pwInput').value = '';
+  $('pwModal').classList.remove('hidden');
+  setTimeout(() => $('pwInput').focus(), 20);
+}
+
+function closePasswordModal(){
+  $('pwModal').classList.add('hidden');
+}
+
+$('adminToggle').addEventListener('click', () => {
+  const isAdminOpen = !$('adminPanel').classList.contains('hidden');
+  if(isAdminOpen){
+    setAdminView(false);
+    return;
+  }
+  if(adminUnlocked){
+    setAdminView(true);
+  }else{
+    openPasswordModal();
+  }
+});
+
+$('pwCancel').addEventListener('click', closePasswordModal);
+$('pwModal').addEventListener('click', e => {
+  if(e.target === $('pwModal')) closePasswordModal();
+});
+
+$('pwForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const input = $('pwInput').value.trim();
+  if(input === ADMIN_PASSCODE){
+    adminUnlocked = true;
+    sessionStorage.setItem(STORAGE_KEYS.adminUnlocked, 'true');
+    closePasswordModal();
+    setAdminView(true);
+  }else{
+    $('pwError').textContent = '비밀번호가 올바르지 않습니다.';
+  }
+});
+
+$('lockAdminBtn').addEventListener('click', () => {
+  adminUnlocked = false;
+  sessionStorage.removeItem(STORAGE_KEYS.adminUnlocked);
+  setAdminView(false);
+});
+
+$('adminForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const word = $('newWord').value.trim();
+  const pron = $('newPron').value.trim();
+  const meanings = $('newMeanings').value.split(/\r?\n/).map(s => s.trim()).filter(Boolean);
+  const status = $('adminStatus');
+  if(!/^[a-zA-Z]+(?:[ '\u2019-][a-zA-Z]+)*$/.test(word) || !pron || !meanings.length){
+    status.classList.add('error');
+    status.textContent = '영어 단어, 발음 표기와 뜻을 올바르게 입력해 주세요.';
+    return;
+  }
+  words.set(word.toLowerCase(), {word, pron, meanings});
+  persistAll(true);
+  status.classList.remove('error');
+  status.textContent = cloudDbUrl
+    ? '단어를 저장하고 클라우드에 동기화했어요.'
+    : '단어를 브라우저에 저장했어요.';
+  $('searchInput').value = word;
+  renderWord(word);
+  $('adminForm').reset();
+});
+
+$('saveCloudBtn').addEventListener('click', async () => {
+  const raw = $('firebaseConfigInput').value.trim();
+  const cStatus = $('cloudStatus');
+  if(!raw){
+    cloudDbUrl = '';
+    localStorage.removeItem(STORAGE_KEYS.firebaseConfig);
+    updateSyncBadge('● 브라우저 저장', false);
+    cStatus.classList.remove('error');
+    cStatus.textContent = '클라우드 설정을 비우고 브라우저 저장소만 사용합니다.';
+    return;
+  }
+  try{
+    const parsed = JSON.parse(raw);
+    const dbUrl = getNormalizedDbUrl(parsed);
+    if(!dbUrl) throw new Error('databaseURL 누락');
+    localStorage.setItem(STORAGE_KEYS.firebaseConfig, JSON.stringify(parsed));
+    cloudDbUrl = dbUrl;
+    cStatus.classList.remove('error');
+    cStatus.textContent = '클라우드 동기화를 진행 중입니다...';
+    await syncWithCloud(true);
+    cStatus.textContent = 'Firebase 클라우드와 연결되어 동기화되었습니다.';
+  }catch(_){
+    cStatus.classList.add('error');
+    cStatus.textContent = '올바른 Firebase JSON(databaseURL 포함)을 입력해 주세요.';
+  }
+});
+
+$('clearLocalBtn').addEventListener('click', () => {
+  localStorage.removeItem(STORAGE_KEYS.words);
+  localStorage.removeItem(STORAGE_KEYS.entries);
+  entries.clear();
+  loadInitialWords();
+  renderWord('wonder');
+  renderCalendar();
+  renderSchedule();
+  $('adminStatus').classList.remove('error');
+  $('adminStatus').textContent = '브라우저 저장 데이터를 기본값으로 초기화했어요.';
+});
+
+const now = new Date();
+let viewYear = now.getFullYear(), viewMonth = now.getMonth();
+let selected = keyOf(now);
+
+function keyOf(d){
+  return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+}
+function record(){
+  if(!entries.has(selected)) entries.set(selected, {studied:false, items:[]});
+  return entries.get(selected);
+}
+function renderCalendar(){
+  const grid = $('calendar');
+  grid.replaceChildren();
+  $('monthLabel').textContent = viewYear + '년 ' + (viewMonth + 1) + '월';
+  ['일','월','화','수','목','금','토'].forEach(d => grid.appendChild(el('div', 'weekday', d)));
+  const offset = new Date(viewYear, viewMonth, 1).getDay();
+  const days = new Date(viewYear, viewMonth + 1, 0).getDate();
+  for(let i = 0; i < offset; i++) grid.appendChild(el('div', 'blank'));
+  for(let day = 1; day <= days; day++){
+    const date = new Date(viewYear, viewMonth, day);
+    const key = keyOf(date);
+    const b = el('button', 'day', String(day));
+    b.type = 'button';
+    b.setAttribute('aria-label', viewYear + '년 ' + (viewMonth + 1) + '월 ' + day + '일');
+    b.setAttribute('aria-pressed', String(key === selected));
+    if(key === keyOf(new Date())) b.classList.add('today');
+    if(key === selected) b.classList.add('selected');
+    const data = entries.get(key);
+    if(data && (data.studied || data.items.length)) b.classList.add('has-entry');
+    b.addEventListener('click', () => { selected = key; renderCalendar(); renderSchedule(); });
+    grid.appendChild(b);
+  }
+}
+function renderSchedule(){
+  const parts = selected.split('-').map(Number);
+  $('selectedDate').textContent = parts[1] + '월 ' + parts[2] + '일';
+  const data = record();
+  $('studied').checked = data.studied;
+  const list = $('scheduleList');
+  list.replaceChildren();
+  if(!data.items.length){
+    list.appendChild(el('li', 'no-schedule', '아직 등록된 일정이 없어요.'));
+    return;
+  }
+  data.items.forEach((item, i) => {
+    const li = el('li', 'schedule-item');
+    const time = el('time', '', item.time);
+    const text = el('span', '', item.text);
+    const del = el('button', 'delete-btn', '×');
+    time.dateTime = item.time;
+    del.type = 'button';
+    del.setAttribute('aria-label', item.time + ' ' + item.text + ' 삭제');
+    del.addEventListener('click', () => {
+      data.items.splice(i, 1);
+      persistAll(true);
+      renderSchedule();
+      renderCalendar();
+    });
+    li.append(time, text, del);
+    list.appendChild(li);
+  });
+}
+
+$('prevMonth').addEventListener('click', () => { viewMonth--; if(viewMonth < 0){ viewMonth = 11; viewYear--; } renderCalendar(); });
+$('nextMonth').addEventListener('click', () => { viewMonth++; if(viewMonth > 11){ viewMonth = 0; viewYear++; } renderCalendar(); });
+$('studied').addEventListener('change', e => { record().studied = e.target.checked; persistAll(true); renderCalendar(); });
+$('scheduleForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const time = $('scheduleTime').value;
+  const text = $('scheduleText').value.trim();
+  if(!time || !text) return;
+  record().items.push({time, text});
+  record().items.sort((a, b) => a.time.localeCompare(b.time));
+  persistAll(true);
+  e.target.reset();
+  renderSchedule();
+  renderCalendar();
+});
+
+loadInitialWords();
+loadInitialEntries();
+
+try{
+  const savedCfgRaw = localStorage.getItem(STORAGE_KEYS.firebaseConfig);
+  if(savedCfgRaw){
+    $('firebaseConfigInput').value = savedCfgRaw;
+    cloudDbUrl = getNormalizedDbUrl(JSON.parse(savedCfgRaw));
+  }
+}catch(_){}
+
+updateSyncBadge(cloudDbUrl ? '● 클라우드 연결됨' : '● 브라우저 저장', Boolean(cloudDbUrl));
+renderWord('wonder');
+renderCalendar();
+renderSchedule();
+if(cloudDbUrl) syncWithCloud(false);
+})();
+</script>
+</body>
+</html>
